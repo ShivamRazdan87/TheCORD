@@ -62,8 +62,11 @@ const DAYS = 7;
 
 function secret() {
   const s = process.env.SESSION_SECRET;
-  if (!s || s.length < 24) throw new Error('SESSION_SECRET is missing or too short (use 32+ random characters).');
-  return s;
+  if (s && s.length >= 24) return s;
+  // No SESSION_SECRET set: derive one from the private storage token (never sent to the browser).
+  const t = process.env.BLOB_READ_WRITE_TOKEN;
+  if (!t) throw new Error('Storage is not connected yet (BLOB_READ_WRITE_TOKEN is missing).');
+  return crypto.createHash('sha256').update('cord-session:' + t).digest('hex');
 }
 const sign = (v) => crypto.createHmac('sha256', secret()).update(v).digest('base64url');
 

@@ -16,7 +16,7 @@ Everything runs on Vercel: the site, the blog storage (Vercel Blob) and the clie
 |---|---|
 | `ADMIN_EMAIL` | the client's email |
 | `ADMIN_PASSWORD` | a strong password (16+ characters) |
-| `SESSION_SECRET` | 32+ random characters (for example, run `openssl rand -base64 32`) |
+| `SESSION_SECRET` | optional. Leave unset and the site derives a safe one from the storage token |
 
 Add them for **Production**, then **redeploy** (Deployments > ... > Redeploy).
 
