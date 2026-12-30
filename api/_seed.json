@@ -1,0 +1,118 @@
+{
+ "religious-buildings-and-sustainable-behaviour": {
+  "author": "Dr. Ashish Saxena",
+  "blocks": [
+   {
+    "html": "Understanding the impact of design elements on human behaviour. This document explores the relationship between design elements of religious buildings and their impact on human behaviour and sustainable practices, with case studies of religious buildings.",
+    "t": "p"
+   },
+   {
+    "html": "Ashish Saxena, School of Planning and Architecture, Bhopal.",
+    "t": "p"
+   },
+   {
+    "label": "Read the article",
+    "t": "btn",
+    "url": "https://www.scribd.com/document/984718162/Religious-Buildings-and-Sustainable-Behavior-Saxena-A"
+   }
+  ],
+  "category": "Research",
+  "cover": null,
+  "excerpt": "Understanding the impact of design elements on human behaviour: how the design of religious buildings relates to human behaviour and sustainable practices.",
+  "featured": false,
+  "publishedAt": 1798102800000,
+  "seoDesc": "",
+  "seoTitle": "",
+  "status": "published",
+  "tags": [],
+  "title": "Religious Buildings and Sustainable Behaviour",
+  "type": "written",
+  "updatedAt": 1798279200000,
+  "videoUrl": ""
+ },
+ "spontaneous-decision-making-behavior": {
+  "author": "Dr. Ashish Saxena",
+  "blocks": [
+   {
+    "html": "Published in the International Journal of Technology and Design Education, Volume 35, No. 3, 2025.",
+    "t": "p"
+   },
+   {
+    "html": "Spontaneous judgment and decision-making (JDM) are common behaviors that remain ambiguous to be utilized in architecture design studios.",
+    "t": "p"
+   },
+   {
+    "label": "Read the article",
+    "t": "btn",
+    "url": "https://www.springerprofessional.de/en/spontaneous-decision-making-behavior-correlation-of-electroderma/50100752"
+   }
+  ],
+  "category": "Research",
+  "cover": null,
+  "excerpt": "International Journal of Technology and Design Education, Volume 35, No. 3, 2025. Spontaneous judgment and decision-making are common behaviors that remain ambiguous to be utilized in architecture design studios.",
+  "featured": false,
+  "publishedAt": 1798016400000,
+  "seoDesc": "",
+  "seoTitle": "",
+  "status": "published",
+  "tags": [],
+  "title": "Spontaneous decision-making behavior",
+  "type": "written",
+  "updatedAt": 1798279200000,
+  "videoUrl": ""
+ },
+ "throwback-world-habitat-day": {
+  "author": "Dr. Ashish Saxena",
+  "blocks": [
+   {
+    "html": "A throwback from UID &ndash; Unitedworld Institute of Design to World Habitat Day, featuring Ashish Saxena on cognition through neuro-psychology.",
+    "t": "p"
+   },
+   {
+    "label": "View on Instagram",
+    "t": "btn",
+    "url": "https://www.instagram.com/share/IEgDMhMgD"
+   }
+  ],
+  "category": "Updates",
+  "cover": null,
+  "excerpt": "A throwback from UID – Unitedworld Institute of Design to World Habitat Day, featuring Ashish Saxena on cognition through neuro-psychology.",
+  "featured": false,
+  "publishedAt": 1798189200000,
+  "seoDesc": "",
+  "seoTitle": "",
+  "status": "published",
+  "tags": [],
+  "title": "Throwback to World Habitat Day",
+  "type": "written",
+  "updatedAt": 1798279200000,
+  "videoUrl": ""
+ },
+ "where-ancient-wisdom-meets-modern-neurobiology": {
+  "author": "Dr. Ashish Saxena",
+  "blocks": [
+   {
+    "html": "Where ancient contemplative wisdom meets modern neurobiology.",
+    "t": "p"
+   },
+   {
+    "cap": "TheCORD on Instagram",
+    "t": "ig",
+    "url": "https://www.instagram.com/p/DhLELIpy0hq/"
+   }
+  ],
+  "category": "Updates",
+  "cover": null,
+  "excerpt": "From THECORD's Instagram: where ancient contemplative wisdom meets modern neurobiology.",
+  "featured": true,
+  "publishedAt": 1798275600000,
+  "seoDesc": "From THECORD's Instagram: where ancient contemplative wisdom meets modern neurobiology.",
+  "seoTitle": "",
+  "status": "published",
+  "tags": [],
+  "title": "Where ancient contemplative wisdom meets modern neurobiology",
+  "type": "written",
+  "updatedAt": 1798279200000,
+  "videoUrl": ""
+ }
+}
