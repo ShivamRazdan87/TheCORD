@@ -1006,10 +1006,6 @@ body.rt-blogs #vBlogs, body.rt-post #vPost, body.rt-admin #vAdmin { display:bloc
     <div class="lamp-stage reveal" id="lampStage" data-youtube="">
       <canvas class="lamp-canvas" aria-hidden="true"></canvas>
       <div class="lamp-yt" aria-hidden="true"></div>
-      <button class="lamp-toggle" id="lampToggle" type="button" aria-pressed="false" aria-label="Pause the background lamp video">
-        <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
-        <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-      </button>
       <div class="lamp-copy">
         <p class="lamp-line">Designs for Higher Consciousness, Human Health, Emotions &amp; Wellbeing</p>
         <a class="lamp-btn" href="#systems">Begin your journey</a>
@@ -1482,14 +1478,7 @@ body.rt-blogs #vBlogs, body.rt-post #vPost, body.rt-admin #vAdmin { display:bloc
       if (nid && !reduce) { mountVideo(nid); } else { kick(); }
     };
 
-    btn.addEventListener('click', () => {
-      paused = !paused;
-      btn.setAttribute('aria-pressed', String(paused));
-      btn.setAttribute('aria-label', paused ? 'Play the background lamp video' : 'Pause the background lamp video');
-      if (iframe) post(paused ? 'pauseVideo' : 'playVideo');
-      kick();
-    });
-    if (reduce) { btn.setAttribute('aria-pressed', 'true'); btn.setAttribute('aria-label', 'Play the background lamp video'); }
+    /* play/pause button removed */
 
     new IntersectionObserver(es => {
       visible = es[0].isIntersecting;
