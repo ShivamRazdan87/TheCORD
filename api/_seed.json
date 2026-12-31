@@ -3,25 +3,284 @@
   "author": "Dr. Ashish Saxena",
   "blocks": [
    {
-    "html": "Understanding the impact of design elements on human behaviour. This document explores the relationship between design elements of religious buildings and their impact on human behaviour and sustainable practices, with case studies of religious buildings.",
-    "t": "p"
+    "t": "p",
+    "html": "<em>Ashish Saxena, School of Planning and Architecture, Bhopal.</em> Published in the Proceedings of the LeNS world distributed conference 2019 (Vol. 4, Chapter 9: Architectural and Interior Design for Sustainability), edited by Marcelo Ambrosio and Carlo Vezzoli."
    },
    {
-    "html": "Ashish Saxena, School of Planning and Architecture, Bhopal.",
-    "t": "p"
+    "t": "h",
+    "lvl": 2,
+    "text": "Abstract"
    },
    {
-    "label": "Read the article",
+    "t": "p",
+    "html": "People&rsquo;s behaviours are a projection of their experiences in everyday life. Mental adaptation to a rapidly changing environment results in subconscious stress, which has become one of the major concerns in developing urban contexts. Well planned architectural elements contribute significantly to environmental influences on well-being and sustainable behaviour. Religious buildings are apt cases of environments designed for the human mind and higher spirituality."
+   },
+   {
+    "t": "p",
+    "html": "This study mapped human behaviours in three different religious buildings, a mosque, a temple and a church, located in Bhopal, India. It compares the conscious and subconscious behaviour of visitors using common parameters: movement patterns, sitting angles and resting points. These behaviour patterns are analysed alongside the sensory perception of the design elements and principles that provoked them in all the case studies. The study discusses the impact of design elements on the user&rsquo;s mind and their effect on sustainable behaviour and well-being."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Keywords:</strong> Built environment, design elements, sustainable behaviour, religious buildings."
+   },
+   {
+    "t": "h",
+    "lvl": 2,
+    "text": "1. Introduction"
+   },
+   {
+    "t": "p",
+    "html": "India is a country rich in religious architectural styles. Every style differs, yet shares common design principles and purposes: an experience of well-being and higher spirituality. Over the last decade India has been among the fastest developing economies, which has shaped infrastructure and the built environment for a large population. Since most of our time is spent at work or at home, the built environment is an integral part of our lives and contributes significantly to our experiences."
+   },
+   {
+    "t": "p",
+    "html": "Along with a new work culture, higher productivity, better output and good health have become priorities. Demand for alternative practices such as Vaastu and Feng Shui has therefore increased, as people try to make spaces positive in experience and sustainable in behaviour. Religious building design and its elements evolved with the spread of culture, shaped by geography, available materials, craftsmanship and cultural influences. These principles and elements contribute to a unique experience of the spiritual self."
+   },
+   {
+    "t": "p",
+    "html": "The objective of the study is to find the elements and principles that contribute to spiritual experience and sustainable behaviour. Many interdisciplinary researches, such as neuroscience, psychology and environment-behaviour studies, focus on user experience within a built environment. This study seeks to understand mind experiences through human behaviour mapping, by analysing design elements and sensory perception within religious buildings. The results re-evaluate design principles in the current context, and the learning can be taken forward to future religious buildings, spiritual built environments and other environments focused on human experience and well-being."
+   },
+   {
+    "t": "h",
+    "lvl": 2,
+    "text": "2. Literature review"
+   },
+   {
+    "t": "p",
+    "html": "Experiencing architecture is a sensory exercise in design elements such as lines, colours, materials and texture, which have psychological and physiological effects on our biological and spiritual selves. It is therefore important to understand spirituality and its relationship with sustainable behaviour. The process of affordance then explains how design elements influence sensory perception and cognition. Perception leads to precognitive emotional responses in a built environment, which cause conscious and subconscious behaviours."
+   },
+   {
+    "t": "h",
+    "lvl": 3,
+    "text": "2.1 Spirituality and sustainable behaviour"
+   },
+   {
+    "t": "p",
+    "html": "The principal function of the human mind is to make sense of itself with respect to its environment, which brings one closer to awareness of self, consciousness and truth each time we contemplate (Zeisel, 2006). Spirituality has been described as:"
+   },
+   {
+    "t": "quote",
+    "text": "A way of being in the world in which a person feels a sense of connectedness to self, others, and/or a higher power or nature; a sense of meaning in life; and transcendence beyond self, everyday living, and suffering.",
+    "cite": "Weathers, McCarthy & Coffey, 2015"
+   },
+   {
+    "t": "p",
+    "html": "Like a piece of art, profound architecture connects consciousness back to the world and directs our senses to self and being. Collective stimulation of the senses constructs a self-image that becomes part of our experience of the world and lets us experience ourselves as spiritual beings (Pallasmaa, 2008). The brain, mind and behaviour of humans result from the biological and cultural evolution of the past (Gazzaniga, 2008)."
+   },
+   {
+    "t": "p",
+    "html": "The mind perceives spirituality in various forms and needs, among them social needs, a sense of belonging, self-actualisation, and the search for meaning, truth, wisdom and justice (Nussbaumer, 2014). These formulate sustainable behaviour. Sustainable behaviour integrates the realisation of values, norms, beliefs and a sense of responsibility, focused on providing well-being for oneself and other living beings, including present and future generations (Andic, 2014)."
+   },
+   {
+    "t": "h",
+    "lvl": 3,
+    "text": "2.2 Affordances of the built environment"
+   },
+   {
+    "t": "p",
+    "html": "Based on people&rsquo;s experiences in an environment, J. J. Gibson coined the concept of affordances in the 1970s. An affordance is the cognitive ability to understand the opportunities a space or object offers (Goldhagen, 2017). A doorway invites us to pass through it, and stepping stones in a garden lead us along a specific route. According to Jon Lang, any built environment has the potential to induce human experience and behaviour:"
+   },
+   {
+    "t": "quote",
+    "text": "Information about the environment is obtained through perceptual processes that are guided by schemata motivated by needs. These schemata are partially innate and partially learned. They form the linkage between perception and cognition. They guide not only the perceptual processes but also emotional responses (affect) and actions (spatial behaviour), which in turn affect the schemata as the outcomes of behaviour are discerned.",
+    "cite": "Jon Lang"
+   },
+   {
+    "t": "h",
+    "lvl": 3,
+    "text": "2.3 Perception of design elements: the stimulus to mind"
+   },
+   {
+    "t": "p",
+    "html": "The act of the mind, coordinated with inputs from the senses, results in perception (Benson, 2007). We see space upright, which creates a vertical axis of reference, and because we see with two eyes at equal height, a horizontal axis of reference as well. The distance between the point of observation and the object observed creates depth, which leads to a sense of space in the mind (Parmar, 1973)."
+   },
+   {
+    "t": "p",
+    "html": "The most fundamental concern of the mind is to find meaning in the information gathered by the senses. Our mind is an outcome of primitive evolution and begins interpreting preliminary data instinctively, so perception is influenced by information already embodied in the mind. Visual perception is one of the dominant affordances of architecture. The basic elements of architecture that contribute to perception are proportion, scale, rhythm, texture, light, colour and ornamentation (Roth, 2007). These elements contribute significantly to the aesthetic experience of the mind."
+   },
+   {
+    "t": "h",
+    "lvl": 3,
+    "text": "2.4 Senses: windows to cognition"
+   },
+   {
+    "t": "p",
+    "html": "The senses act as our points of interaction with the world, and sensory cognition leads to thoughts and perception (Karunamuni, 2015). The mind perceives a space through the visual sense, which is soon informed by all other senses, by the sensory and motor system, and by memory and metaphor (Goldhagen, 2017). Edward T. Hall (1982) classified the human sensory systems in two categories. <em>Distance receptors</em> cover the visual, auditory, olfactory and gustatory senses. <em>Immediate receptors</em>, which are touch or skin based, cover the kinesthetic, tactile and thermal senses (Nussbaumer, 2014)."
+   },
+   {
+    "t": "p",
+    "html": "Cognition is a process, from nonconscious to conscious, in which mind, body and environment collaborate. We cannot recall a memory unless we revisit, consciously or nonconsciously, at least a few elements of the place where it happened (Goldhagen, 2017). Colours strongly influence emotions, and natural light has psychological as well as physiological effects on human beings (Nussbaumer, 2014). By reducing noise, tranquillity becomes the most powerful auditory experience of any good architecture (Pallasmaa, 2008). High noise creates stress and raises blood pressure and heart rate, while music does the reverse and is comforting. A carefully carved architectural environment is sensitive to silence, sound and echo."
+   },
+   {
+    "t": "p",
+    "html": "The olfactory sense holds deeper memories than vision or sound (Nussbaumer, 2014). The tactile sense integrates our experience of the world with our experience of ourselves as a body. Skin is the oldest and first medium of communication with our environment, which makes the tactile sense the parent of all our sensory organs (Pallasmaa, 2008)."
+   },
+   {
+    "t": "h",
+    "lvl": 3,
+    "text": "2.5 Human behaviour: reflection of mind experiences in an environment"
+   },
+   {
+    "t": "p",
+    "html": "Even when spaces are organised in a systematic order, users are most of the time unable to identify the pattern in a designed environment. While a user is present in the environment, the senses and motor system are active without the user being aware of it. The user registers such spaces nonconsciously and chooses affordances while experiencing the environment. Cognition can be linguistic or pre-linguistic, and can happen anywhere between the nonconscious and the conscious (Goldhagen, 2017)."
+   },
+   {
+    "t": "p",
+    "html": "Metaphors are linguistic tools for creative cognition (Indurkhya), and our fundamental conceptual system of thinking is metaphorical in nature. &ldquo;Argument&rdquo; is &ldquo;war&rdquo;, &ldquo;good&rdquo; is &ldquo;up&rdquo; and &ldquo;affection&rdquo; is &ldquo;warmth&rdquo; (Johnsen, 2003). In the same way, architecture is interpreted and experienced through embodied metaphors: a high plinth symbolises power, fat columns symbolise strength, and high minarets or a vaulted ceiling symbolise greatness."
+   },
+   {
+    "t": "p",
+    "html": "Complex processes in the mind, driven by external (visual) and internal (metaphorical) stimuli, evoke involuntary emotions, memories and thoughts. The mental and physical response of the human body to the environment is called behaviour. External physical responses are <em>overt</em> behaviours, whereas internal responses such as emotions and feelings are <em>covert</em> behaviours."
+   },
+   {
+    "t": "h",
+    "lvl": 2,
+    "text": "3. Methodology"
+   },
+   {
+    "t": "p",
+    "html": "Three religious buildings, a mosque, a temple and a church, were selected within one city. The physical environment of each building was recorded individually, based on elements of design and sensory perception. Users and their behaviour were recorded for each case study using common parameters: movement pattern in the complex, halting zones, sitting zones, and talking or interaction zones. Similar patterns identified in all three case studies were attributed to design elements and sensory perception. Finally, the behaviour patterns were analysed with respect to the design elements and sensory perception common to all case studies, to understand the relationship between design elements, sensory perception and human behaviour."
+   },
+   {
+    "t": "h",
+    "lvl": 3,
+    "text": "3.1 Case studies"
+   },
+   {
+    "t": "p",
+    "html": "The study was carried out during the month of September. All the selected buildings are important structures in Bhopal, a city in central India."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Case study I: Moti Mosque.</strong> An Islamic religious structure built in 1860, at the junction of busy roads. Noise is significantly cut by the high plinth and introvert courtyard planning. The structure is in Indian Islamic style with a three-gateway approach, and the fourth side holds the mihrab facing west, the direction for offering prayer. &ldquo;Moti&rdquo; means pearl: the mosque is named for its mihrab, built in white marble, which stands out from the rest of the building in red sandstone, including two huge minarets."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Case study II: Laxmi Narayan Temple.</strong> Also known as Birla Mandir, constructed in 1960. This Hindu temple stands on one of the highest points in the city, with a cliff to the north, and the panoramic view of the city adds interest for visitors. The tall cupola and bright colours highlight the building and its complex from a distance, on a silent road. The building sits in the middle of a landscaped complex, its periphery covered with deciduous trees, on a high plinth facing east."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Case study III: St. Francis of Assisi Cathedral.</strong> The oldest church in Bhopal, funded by the British and built in 1824, before independence. It is a typical Christian structure with a central aisle and a nave in vault construction. A beautifully painted rear wall and the cross behind the altar catch the eye of the visitor entering. The tapered high facade, with a sculpture of St. Francis and a cross on top, catches the eye on entering the small complex. A statue of Mother Mary to the left and a baby Jesus grotto to the right of the entrance gate are cosy places to sit and contemplate under the large shade of the trees in hot summers."
+   },
+   {
+    "t": "h",
+    "lvl": 2,
+    "text": "4. Findings"
+   },
+   {
+    "t": "h",
+    "lvl": 3,
+    "text": "4.1 Analysis of design elements"
+   },
+   {
+    "t": "p",
+    "html": "Several common findings emerged from analysing the design elements of the religious buildings."
+   },
+   {
+    "t": "list",
+    "html": "<ul><li>All case studies are large-span structures that accommodate large numbers of visitors, with emphasis on verticality: the tapered facade of the church, the tall cupola of the temple and the minarets of the mosque.</li><li>The mosque and temple rest on plinths almost twice the human height.</li><li>All the buildings are symmetrical about a central axis, which holds other design elements such as the entrance and the centre of worship. The axes of the mosque and temple are aligned to a particular direction according to religious belief.</li><li>Carvings and cornices follow the respective architectural styles. Openings, vaults and columns follow a constant pattern that also represents the structural system.</li><li>Tall main halls are set off by a humane entrance foyer or canopy. All entrances are highlighted by mouldings or carvings and a detailed wooden door.</li><li>Local stone is used for the floors, except in the church, where new tiles were laid in a later renovation. Walls are painted plaster in the church and temple, and mainly sandstone in the mosque.</li><li>The church is white, the mosque shows the natural red and white of its stone, and the temple is painted in bright colours.</li><li>Other features enhance the built environment: a water body in the mosque, a small worship structure and water body in the temple, and the grotto and Mother Mary statue at the church.</li></ul>"
+   },
+   {
+    "t": "h",
+    "lvl": 3,
+    "text": "4.2 Sensory perception"
+   },
+   {
+    "t": "p",
+    "html": "Prominent stimuli were observed in relation to the design elements common to all the case studies. A high plinth and a tall structure attract the user&rsquo;s attention. Traditional carvings and motifs stimulate cultural memory, taking one mentally into the past and bringing attention to the dynamics of time. The precognitive emotions of time are strengthened by the wear and tear of natural materials such as stone, wood, trees and metal, which heightens the consciousness of the mind."
+   },
+   {
+    "t": "p",
+    "html": "Silence and sound have a unique effect on the user&rsquo;s experience. In all case studies the buildings cut sound through thick walls, high plinths and dense natural vegetation. The ringing of bells and the chanting of prayers draw attention away from our own thoughts and lead the mind to a soothing, contemplative zone. Smell comes from flowers and incense used in ritual ceremony."
+   },
+   {
+    "t": "p",
+    "html": "Observations were made at different times of day, and the ambience varied from morning to afternoon and evening. Stone transferred heat in the temple and mosque through the day, whereas the wooden bench in the church protected against the touch of cold in the evening. The shade of trees and water features reduced the ambient temperature on a sunny day. The touch of wind, from cross ventilation through window openings and at the high plinth, comforts the skin in all these premises."
+   },
+   {
+    "t": "h",
+    "lvl": 3,
+    "text": "4.3 User behaviours"
+   },
+   {
+    "t": "p",
+    "html": "The behaviour of visitors was mapped in each case study: movement patterns, halting locations, talking zones, sitting locations and the orientation of seating, along with group size. The following similarities were observed in all the built environments."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Users.</strong> Users were typed by gender and group size. The mosque had individual or paired local regular users, largely male. The temple had regular and tourist visitors, a mix of men, women and children, mostly in groups or pairs and rarely single. Women were the dominant visitors in the church during the evening, visiting in pairs or alone and less in groups."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Movement patterns.</strong> Most movement happened on the primary or secondary axis of the buildings, caused by affordances of design elements: the entrance gate to the site, steps to the plinth, features in the complex, the entrance porch and the worship point on the primary axis. Deviations came from secondary magnets such as the grotto and Mother Mary statue in the church, secondary worship points in the temple and the priest&rsquo;s room in the mosque, or from the solar pattern. Movement left the major axis to follow shadow zones in the mosque and temple. Because the temple complex sits at the edge of a cliff, visitors were drawn by the panoramic city view to the south. Visitors approached close to the holy place in the temple and church, while distance was maintained from the mihrab in the mosque court, in keeping with religious belief."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Halting zones.</strong> Halting zones were found on the major axis or close to prominent design features. They represent attentive behaviour, a mark of respect or realisation. Halt zones in front of entrance doors are footwear removal points, a mark of respect in all the case studies, the church included in the Indian context. Halting points inside the main halls of the temple, in front of the water feature in the mosque and close to the altar are zones of attention. All halting points outside covered areas were influenced by the shadow of the building or trees, and by secondary worship points in the temple and church complexes."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Sitting zones.</strong> These are well-defined zones, either inside buildings or in shade in the open. Most of them are visually connected to the worship place when inside the building, and the seating faced it. External sitting zones were dominated by shadow patterns in the daytime."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Talking zones.</strong> Talking happened within groups and pairs. Most of it coincided with sitting zones, and almost all of it was away from worship points, showing a subconscious acknowledgement of the environment."
+   },
+   {
+    "t": "h",
+    "lvl": 2,
+    "text": "5. Recommendations"
+   },
+   {
+    "t": "p",
+    "html": "The study was restricted to Bhopal. Applying it to larger geographic conditions and specific time periods will provide new insights. Validating the findings through extensive interviews will also give a better understanding of human experiences in future studies."
+   },
+   {
+    "t": "h",
+    "lvl": 2,
+    "text": "6. Discussion"
+   },
+   {
+    "t": "p",
+    "html": "We see the world with the eyes of our mind. Design elements are part of the world and affect our senses and the perception of our minds. This generates a precognitive emotional response and thus feelings. Sensitively designed elements make one aware of oneself as being in the world, and this contemplation leads to mental rest, peace and improved spiritual experience in religious settings."
+   },
+   {
+    "t": "p",
+    "html": "Axis, symmetry and rhythm are subtle experiences and remain unconscious to the mind, whereas scale and proportion stimulate the mind to gain attention. Natural elements such as sunlight and shadow, water, wind, trees and natural materials keep the mind connected to the world in architectural settings, whereas traditional patterns make the mind travel back in time."
+   },
+   {
+    "t": "p",
+    "html": "The study highlights the importance of all the senses in comprehending the built environment. Sensory richness leads to attention to time, self and the world around us, and so makes us conscious. The richer the aesthetic experience, the more likely it is to lead to spiritual awareness, sustainable behaviour and well-being."
+   },
+   {
+    "t": "p",
+    "html": "Rituals play an important role in religious buildings. Ritual ceremony engages the olfactory and gustatory senses, and without rituals a religious building becomes an ordinary piece of architecture. The spiritual environment makes one aware of the moment in time, and through stimulation of the senses by design elements it leads to creative imagination (meditation) of one&rsquo;s being, which connects the person with <em>God or Nature or Truth</em> and Sustainability."
+   },
+   {
+    "t": "h",
+    "lvl": 2,
+    "text": "Bibliography"
+   },
+   {
+    "t": "list",
+    "html": "<ol><li>Benson, N. C. (2007). <em>Introducing Psychology.</em> Cambridge: Cambridge Icon Books.</li><li>Damasio, A. (2010). <em>Self Comes to Mind: Constructing the Conscious Brain.</em> New York: Pantheon Books.</li><li>Andic, D. (2014). Interdisciplinary Approaches to Sustainable Development in Higher Education: A Case Study from Croatia. University of Rijeka. In <em>Handbook of Research on Pedagogical Innovations for Sustainable Development.</em></li><li>Gazzaniga, M. S. (2008). <em>Human: the science behind what makes your brain unique</em> (pp. 67-98). New York: HarperCollins Publishers.</li><li>Goldhagen, S. W. (2017). <em>Welcome to Your World: How Built Environment Shapes Our Lives.</em> New York: HarperCollins Publishers.</li><li>Goody, J. (2002, April). The Anthropology of the Senses and Sensations. <em>La Ricerca Folklorica, No. 45, Antropologia delle sensazioni.</em> Grafo Spa.</li><li>Indurkhya, B. (n.d.). On the Role of Metaphor in Creative Cognition. Hyderabad: Cognitive Science Laboratory, IIT.</li><li>Johnsen, G. L. (2003). <em>Metaphors we live by.</em> Chicago: The University of Chicago Press.</li><li>Karunamuni, N. D. (2015, April-June). The Five-Aggregate Model of the Mind. <em>SAGE Open.</em> SAGE.</li><li>Kder, W. A. (n.d.). Architecture and Human Behavior: Does Design Affect Our Senses? Cairo: Cairo University.</li><li>Nussbaumer, L. (2014). Human Factors in Built Environment (pp. 123-148). New York: Fairchild Books/Bloomsbury.</li><li>Mallgrave, H. F. (2013). <em>Architecture and embodiment: implications of the new sciences and humanities for design.</em> London: Taylor and Francis.</li><li>Mallgrave, H. F. (2013). <em>Architecture and Embodiment: The Implications of the New Sciences and Humanities for Design</em> (pp. 121-129). London and New York: Routledge.</li><li>McCarter, R., &amp; Pallasmaa, J. (2012). <em>Understanding architecture: a primer on architecture as experience.</em> London: Phaidon.</li><li>Pallasmaa, J. (2008). <em>The Eyes of the Skin: Architecture and the Senses.</em> West Sussex: John Wiley &amp; Sons Ltd.</li><li>Robinson, S., &amp; Pallasmaa, J. (2017). <em>Mind in architecture: neuroscience, embodiment, and the future of design.</em> Cambridge: MIT Press.</li><li>Roth, L. M. (2007). <em>Understanding Architecture: Its Elements, History, and Meaning.</em> Eugene: Westview Press.</li><li>Parmar, V. S. (1973). <em>Design Fundamentals in Architecture.</em> Mumbai: Somaiya Publications Pvt. Ltd.</li><li>Weathers, E., McCarthy, G., &amp; Coffey, A. (2015). Concept Analysis of Spirituality: An Evolutionary Approach. <em>Nursing Forum</em>, p. 15.</li><li>Zeisel, J. (2006). <em>Inquiry by design: environment/behavior/neuroscience in architecture, interiors, landscape</em> (p. 154). New York: W. W. Norton.</li></ol>"
+   },
+   {
+    "t": "p",
+    "html": "<small>Reproduced from the LeNS world distributed conference proceedings (2019), licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. &copy; Ashish Saxena.</small>"
+   },
+   {
     "t": "btn",
+    "label": "Read on Scribd",
     "url": "https://www.scribd.com/document/984718162/Religious-Buildings-and-Sustainable-Behavior-Saxena-A"
    }
   ],
   "category": "Research",
   "cover": null,
-  "excerpt": "Understanding the impact of design elements on human behaviour: how the design of religious buildings relates to human behaviour and sustainable practices.",
+  "excerpt": "How do the design elements of a mosque, a temple and a church shape the way people move, pause and sit? A behavioural study of three religious buildings in Bhopal.",
   "featured": false,
   "publishedAt": 1798102800000,
-  "seoDesc": "",
+  "seoDesc": "How do the design elements of a mosque, a temple and a church shape the way people move, pause and sit? A behavioural study of three religious buildings in Bhopal.",
   "seoTitle": "",
   "status": "published",
   "tags": [],
