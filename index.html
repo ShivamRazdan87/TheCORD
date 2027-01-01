@@ -927,103 +927,6 @@ body.rt-blogs #vBlogs, body.rt-post #vPost, body.rt-admin #vAdmin { display:bloc
 @media (max-width:900px){ .nav-admin{ display:none; } }
 /* FEATURE:blog-cms END */
 
-
-/* LAB:admin-redesign START — studio-style admin (dark ink workspace) */
-body.rt-admin { background:#17100b; }
-body.rt-admin #navbar, body.rt-admin footer, body.rt-admin .side-label, body.rt-admin #cordLine { display:none !important; }
-body.rt-admin #vAdmin { min-height:100vh; padding:0 0 90px !important; background:
-  radial-gradient(900px 420px at 85% -10%, rgba(239,203,130,.10), transparent 60%),
-  radial-gradient(700px 380px at 0% 0%, rgba(181,149,106,.10), transparent 60%), #17100b; color:#efe6d8; }
-body.rt-admin .cv { max-width:1120px; }
-#vAdmin .cms-bar { position:sticky; top:0; z-index:50; margin:0 0 28px; padding:14px 0; background:rgba(23,16,11,.88); box-shadow:0 0 0 100vmax rgba(23,16,11,.88); clip-path:inset(0 -100vmax); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid rgba(239,203,130,.16); display:grid; grid-template-columns:auto 1fr auto; gap:14px; align-items:center; }
-#vAdmin .cms-bar > div:first-child { display:flex; gap:10px; align-items:center; }
-#vAdmin .cms-bar > div:first-child::before { content:"The Cord · Studio"; font:500 21px 'Cormorant Garamond',serif; color:#EFCB82; letter-spacing:.02em; margin-right:10px; white-space:nowrap; }
-#vAdmin .cms-tabs { justify-content:center; gap:4px; background:rgba(255,255,255,.05); padding:4px; border-radius:999px; justify-self:center; }
-#vAdmin .cms-tabs .cms-btn { border:0; border-radius:999px; min-height:38px; padding:0 16px; color:#cdbfae; letter-spacing:1.2px; }
-#vAdmin .cms-tabs .cms-btn:hover { background:rgba(255,255,255,.08); color:#fff; }
-#vAdmin .cms-tabs .cms-btn[aria-current="true"] { background:#EFCB82; color:#1E140E; }
-#vAdmin .cms-btn { border-radius:10px; border-color:rgba(255,255,255,.18); color:#efe6d8; background:rgba(255,255,255,.03); transition:background .18s, border-color .18s, transform .18s; }
-#vAdmin .cms-btn:hover { background:rgba(255,255,255,.09); border-color:rgba(239,203,130,.5); }
-#vAdmin .cms-btn:active { transform:translateY(1px); }
-#vAdmin .cms-btn.primary { background:linear-gradient(180deg,#f3d58e,#e3b964); border-color:#e3b964; color:#1E140E; box-shadow:0 6px 18px rgba(239,203,130,.18); }
-#vAdmin .cms-btn.primary:hover { background:linear-gradient(180deg,#f7dea3,#ebc572); }
-#vAdmin .cms-btn.danger { color:#ff9c8f; border-color:rgba(255,156,143,.35); background:transparent; }
-#vAdmin .cms-btn.danger:hover { background:rgba(255,156,143,.10); border-color:#ff9c8f; }
-#vAdmin .backlink { border:0; padding:0; margin:0; color:#cdbfae; } #vAdmin .backlink:hover { color:#EFCB82; }
-#vAdmin .stats { gap:14px; }
-#vAdmin .stat { background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.09); border-radius:16px; padding:20px 18px; position:relative; overflow:hidden; }
-#vAdmin .stat::after { content:""; position:absolute; right:-18px; top:-18px; width:70px; height:70px; border-radius:50%; background:rgba(239,203,130,.08); }
-#vAdmin .stat b { font-size:46px; color:#EFCB82; } #vAdmin .stat span { color:#b9ab98; }
-#vAdmin .panel { background:rgba(255,255,255,.035); border:1px solid rgba(255,255,255,.09); border-radius:18px; padding:24px; }
-#vAdmin .panel h2 { color:#f5ecdd; font-size:26px; }
-#vAdmin .row-p { background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.07); border-radius:14px; padding:14px 16px; transition:border-color .18s, background .18s; }
-#vAdmin .row-p:hover { border-color:rgba(239,203,130,.35); background:rgba(255,255,255,.05); }
-#vAdmin .row-p h3 { color:#f5ecdd; font-size:21px; } #vAdmin .row-p small { color:#b9ab98; }
-#vAdmin .acts .cms-btn { min-height:36px; border-radius:8px; }
-#vAdmin .pill { font-size:9px; padding:4px 10px; }
-#vAdmin .pill.published { background:rgba(82,183,136,.18); color:#7fe0b0; box-shadow:inset 0 0 0 1px rgba(82,183,136,.4); }
-#vAdmin .pill.draft { background:rgba(239,203,130,.16); color:#EFCB82; box-shadow:inset 0 0 0 1px rgba(239,203,130,.4); }
-#vAdmin .pill.archived { background:rgba(255,255,255,.08); color:#b9ab98; box-shadow:inset 0 0 0 1px rgba(255,255,255,.15); }
-#vAdmin .pill.trashed { background:rgba(255,156,143,.16); color:#ff9c8f; box-shadow:inset 0 0 0 1px rgba(255,156,143,.4); }
-#vAdmin .pill.scheduled { background:rgba(142,202,230,.16); color:#8ecae6; box-shadow:inset 0 0 0 1px rgba(142,202,230,.4); }
-#vAdmin .field label, #vAdmin .add-bar > span, #vAdmin .blk-h { color:#b9ab98; }
-#vAdmin input[type=text], #vAdmin input[type=search], #vAdmin input[type=url], #vAdmin input[type=email], #vAdmin input[type=password], #vAdmin input[type=datetime-local], #vAdmin textarea, #vAdmin select, .lst-tools input, .gate input { background:rgba(255,255,255,.05) !important; border:1px solid rgba(255,255,255,.14) !important; border-radius:10px !important; color:#f5ecdd !important; transition:border-color .18s, box-shadow .18s; }
-#vAdmin input:focus, #vAdmin textarea:focus, #vAdmin select:focus { border-color:#EFCB82 !important; box-shadow:0 0 0 3px rgba(239,203,130,.16); outline:0; }
-#vAdmin ::placeholder { color:#8f8272; }
-#vAdmin .cms-view .title-in, #vAdmin .title-in { font-size:34px !important; }
-#vAdmin .blk { background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.09); border-radius:14px; overflow:hidden; }
-#vAdmin .blk-h { background:rgba(255,255,255,.04); border-bottom:1px solid rgba(255,255,255,.07); }
-#vAdmin .ce { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.12); border-radius:10px; color:#f5ecdd; }
-#vAdmin .cover-prev { border-radius:12px; border:1px solid rgba(255,255,255,.12); }
-#vAdmin .hint2, #vAdmin .field small { color:#9d8f7d; }
-#vAdmin .gate { background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02)); border:1px solid rgba(239,203,130,.22); border-radius:22px; padding:44px 34px; margin:14vh auto 0; box-shadow:0 30px 80px rgba(0,0,0,.45); }
-#vAdmin .gate h2 { font-size:38px; color:#EFCB82; }
-#vAdmin .gate p { color:#cdbfae; }
-.toast { border-radius:12px; } .modal { border-radius:18px; background:#241810; border-color:rgba(239,203,130,.25); }
-@media (max-width:900px){ #vAdmin .cms-bar { grid-template-columns:1fr auto; } #vAdmin .cms-tabs { grid-column:1/-1; order:3; justify-self:stretch; overflow-x:auto; flex-wrap:nowrap; } #vAdmin .cms-bar > div:first-child::before { display:none; } }
-/* LAB:admin-redesign END */
-
-/* LAB:public-polish START */
-:root { --bg:#9A7D5B; --white-muted:rgba(255,255,255,.88); --grey-card:rgba(38,26,17,.34); --grey-card-border:rgba(255,255,255,.14); }
-body:not(.rt-admin) { background:
-  radial-gradient(1100px 600px at 50% -5%, rgba(239,203,130,.22), transparent 65%),
-  linear-gradient(180deg,#A5875F 0%,#8F7452 45%,#7D6445 100%) fixed; }
-body:not(.rt-admin)::after { content:""; position:fixed; inset:0; pointer-events:none; z-index:1; opacity:.07; mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
-#navbar { background:rgba(30,20,14,.62); border-bottom:1px solid rgba(239,203,130,.18); backdrop-filter:blur(16px) saturate(1.2); -webkit-backdrop-filter:blur(16px) saturate(1.2); }
-#navbar.scrolled { background:rgba(30,20,14,.84); }
-#navbar a { transition:color .2s; } #navbar a:hover { color:#EFCB82; }
-.section-eyebrow { color:#EFCB82; letter-spacing:5px; }
-.section-title { text-shadow:0 2px 30px rgba(30,20,14,.25); text-wrap:balance; }
-.divider { width:72px; height:2px; background:linear-gradient(90deg,transparent,#EFCB82,transparent); opacity:.9; }
-.btn-primary { background:linear-gradient(180deg,#24364a,#1C2B3A); border:1px solid rgba(239,203,130,.35); border-radius:2px; box-shadow:0 10px 26px rgba(20,14,9,.28); }
-.btn-primary:hover { background:linear-gradient(180deg,#EFCB82,#e0b763); color:#1E140E; border-color:#EFCB82; transform:translateY(-2px); }
-.btn-outline { border-radius:2px; border-color:rgba(255,255,255,.55); }
-.btn-outline:hover { border-color:#EFCB82; color:#EFCB82; background:rgba(239,203,130,.08); }
-#systems { background:linear-gradient(180deg,rgba(30,20,14,.10),rgba(30,20,14,.04)); }
-.system-img img { border-radius:14px; box-shadow:0 30px 60px -20px rgba(20,12,6,.55); transition:transform .5s cubic-bezier(.2,.7,.2,1); }
-.system:hover .system-img img { transform:scale(1.015); }
-.system-card-num { color:#EFCB82; }
-#methodology { position:relative; background:rgba(30,20,14,.08); }
-#methodology::before, #bio::before, #faq::before { content:""; position:absolute; left:0; right:0; top:0; height:1px; background:linear-gradient(90deg,transparent,rgba(239,203,130,.5),transparent); }
-#faq { position:relative; } #bio { position:relative; background:rgba(30,20,14,.10); }
-.method-card { background:rgba(38,26,17,.34); border:1px solid rgba(239,203,130,.22); border-top:2px solid #EFCB82; border-radius:12px; transition:transform .3s, background .3s, border-color .3s; }
-.method-card:hover { transform:translateY(-4px); background:rgba(255,255,255,.07); border-color:rgba(239,203,130,.45); }
-.method-card-title { color:#EFCB82; }
-.faq-item { transition:background .2s; border-radius:6px; } .faq-item:hover { background:rgba(255,255,255,.035); }
-.faq-q { transition:color .2s; } .faq-q:hover { color:#EFCB82; }
-#news { background:linear-gradient(180deg,#2B1E15,#1E140E); position:relative; }
-#news::before { content:""; position:absolute; left:0; right:0; top:0; height:1px; background:linear-gradient(90deg,transparent,rgba(239,203,130,.5),transparent); }
-.blog-card { border-radius:14px; background:rgba(255,255,255,.05); border:1px solid rgba(239,203,130,.16); transition:transform .3s, border-color .3s, box-shadow .3s; }
-.blog-card:hover { transform:translateY(-5px); border-color:rgba(239,203,130,.5); box-shadow:0 26px 50px -24px rgba(0,0,0,.6); }
-.blog-card .blog-cover.has, .blog-card .blog-cover { border-radius:10px; overflow:hidden; }
-#contact input, #contact textarea { border-radius:8px; background:rgba(30,20,14,.16); border:1px solid rgba(255,255,255,.3); color:#fff; transition:border-color .2s, box-shadow .2s; }
-#contact input:focus, #contact textarea:focus { border-color:#EFCB82; box-shadow:0 0 0 3px rgba(239,203,130,.18); outline:0; }
-footer { background:#1E140E !important; border-top:1px solid rgba(239,203,130,.2); }
-a:focus-visible, button:focus-visible { outline:2px solid #EFCB82; outline-offset:3px; }
-@media (prefers-reduced-motion:reduce){ .method-card, .blog-card, .system-img img { transition:none; } }
-.nav-logo .the { color:#EFCB82; }
-/* LAB:public-polish END */
 </style>
 </head>
 <body>
@@ -1063,7 +966,7 @@ a:focus-visible, button:focus-visible { outline:2px solid #EFCB82; outline-offse
 <section id="hero">
   <h1 class="sr-only">THE CORD</h1>
   <div class="hero-logo-wrap">
-    <img class="hero-logo" src="img/thecord-logo.png" width="1024" height="1024" alt="THE CORD logo: a lotus, a brain and a golden-ratio spiral joined by one cord. Connecting spirituality, cognitive science and design.">
+    <img class="hero-logo" src="img/thecord-logo.jpg" width="1024" height="1024" alt="THE CORD logo: a lotus, a brain and a golden-ratio spiral joined by one cord. Connecting spirituality, cognitive science and design.">
   </div>
   <p class="hero-subtitle">
     The <strong>C</strong>onsciousness &nbsp;<strong>O</strong>smosis By&nbsp;<strong>R</strong>esearch for&nbsp;<strong>D</strong>esign
@@ -1192,7 +1095,7 @@ a:focus-visible, button:focus-visible { outline:2px solid #EFCB82; outline-offse
 <section id="methodology">
   <div class="container">
     <div class="reveal" style="margin-bottom:16px">
-      <img class="method-motif" src="img/motif.png" width="675" height="180" alt="Lotus, brain and golden-ratio spiral joined by a cord">
+      <img class="method-motif" src="img/motif.jpg" width="675" height="180" alt="Lotus, brain and golden-ratio spiral joined by a cord">
       <h2 class="section-title bold">methodology</h2>
     </div>
     <div class="divider reveal" style="margin-bottom:48px"></div>
