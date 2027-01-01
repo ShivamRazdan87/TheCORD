@@ -1045,7 +1045,7 @@ body.rt-blogs #vBlogs, body.rt-post #vPost, body.rt-admin #vAdmin { display:bloc
     <div class="systems-list">
       <article class="system reveal" id="system-1">
         <figure class="system-img">
-          <img id="img-sys1" src="img/system-research.jpg" width="1000" height="1000" loading="lazy" alt="A seated figure with brain hemispheres, nervous system and chakras drawn over a parchment sketch of the Vitruvian Man, golden spiral and classical architecture">
+          <img id="img-sys1" src="img/system-research.jpg" width="1000" height="1000" alt="A seated figure with brain hemispheres, nervous system and chakras drawn over a parchment sketch of the Vitruvian Man, golden spiral and classical architecture">
         </figure>
         <div class="system-text">
           <p class="system-card-num">System 1</p>
@@ -1060,7 +1060,7 @@ body.rt-blogs #vBlogs, body.rt-post #vPost, body.rt-admin #vAdmin { display:bloc
 
       <article class="system reveal" id="system-2">
         <figure class="system-img">
-          <img id="img-sys2" src="img/system-dowsing.jpg" width="1000" height="1000" loading="lazy" alt="A crystal pendulum held over an open hand, surrounded by glowing field lines, a globe and astrological symbols">
+          <img id="img-sys2" src="img/system-dowsing.jpg" width="1000" height="1000" alt="A crystal pendulum held over an open hand, surrounded by glowing field lines, a globe and astrological symbols">
         </figure>
         <div class="system-text">
           <p class="system-card-num">System 2</p>
@@ -1075,7 +1075,7 @@ body.rt-blogs #vBlogs, body.rt-post #vPost, body.rt-admin #vAdmin { display:bloc
 
       <article class="system reveal" id="system-3">
         <figure class="system-img">
-          <img id="img-sys3" src="img/system-design.jpg" width="685" height="685" loading="lazy" alt="A person meditating in a calm, sunlit room with plastered walls, an arched window and dried plants">
+          <img id="img-sys3" src="img/system-design.jpg" width="685" height="685" alt="A person meditating in a calm, sunlit room with plastered walls, an arched window and dried plants">
         </figure>
         <div class="system-text">
           <p class="system-card-num">System 3</p>
@@ -1095,7 +1095,7 @@ body.rt-blogs #vBlogs, body.rt-post #vPost, body.rt-admin #vAdmin { display:bloc
 <section id="methodology">
   <div class="container">
     <div class="reveal" style="margin-bottom:16px">
-      <img class="method-motif" src="img/motif.jpg" width="675" height="180" alt="Lotus, brain and golden-ratio spiral joined by a cord" loading="lazy">
+      <img class="method-motif" src="img/motif.jpg" width="675" height="180" alt="Lotus, brain and golden-ratio spiral joined by a cord">
       <h2 class="section-title bold">methodology</h2>
     </div>
     <div class="divider reveal" style="margin-bottom:48px"></div>
@@ -1316,6 +1316,7 @@ body.rt-blogs #vBlogs, body.rt-post #vPost, body.rt-admin #vAdmin { display:bloc
 
 
 
+<script>if(!('IntersectionObserver' in window)){window.IntersectionObserver=function(){this.observe=this.unobserve=this.disconnect=function(){};this.takeRecords=function(){return[]}}}</script>
 <script>
   document.documentElement.classList.add('js');
   // Nav scroll effect
@@ -1345,10 +1346,24 @@ body.rt-blogs #vBlogs, body.rt-post #vPost, body.rt-admin #vAdmin { display:bloc
   }
 
   // Scroll reveal
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => observer.observe(el));
+  }
+  /* Fallback for in-app viewers (WhatsApp file preview, some webviews) where the observer is missing or never fires:
+     reveal anything near the screen on scroll/timer, and show everything after a few seconds. */
+  (function () {
+    function sweep() { const h = window.innerHeight || 800; revealEls.forEach(el => { const r = el.getBoundingClientRect(); if (r.top < h * 1.05) el.classList.add('visible'); }); }
+    window.addEventListener('scroll', sweep, { passive: true });
+    window.addEventListener('touchmove', sweep, { passive: true });
+    window.addEventListener('resize', sweep);
+    const t = setInterval(sweep, 500);
+    setTimeout(() => { clearInterval(t); revealEls.forEach(el => el.classList.add('visible')); }, 6000);
+    sweep();
+  })();
 
 
   // Clone the three system images into the strip cards (one copy of each image in the file)
