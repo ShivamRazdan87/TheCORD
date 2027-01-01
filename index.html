@@ -902,7 +902,7 @@ body.rt-blogs #vBlogs, body.rt-post #vPost, body.rt-admin #vAdmin { display:bloc
 .row-p h3 { font:500 20px/1.25 'Cormorant Garamond',serif; color:#fff; margin:0 0 4px; overflow-wrap:anywhere; } .row-p small { font:12px 'Montserrat',sans-serif; color:var(--white-soft); }
 .acts { display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end; }
 .pill { display:inline-block; font:600 9px 'Montserrat',sans-serif; letter-spacing:1.4px; text-transform:uppercase; padding:3px 9px; border-radius:999px; margin-right:6px; background:rgba(255,255,255,.2); color:#fff; }
-.pill.published { background:#52b788; color:#06281a; } .pill.draft { background:#EFCB82; color:#1E140E; } .pill.archived { background:#999; color:#111; } .pill.scheduled { background:#8ecae6; color:#05283a; }
+.pill.published { background:#52b788; color:#06281a; } .pill.draft { background:#EFCB82; color:#1E140E; } .pill.archived { background:#999; color:#111; } .pill.scheduled { background:#8ecae6; color:#05283a; } .pill.trashed { background:#ff9c8f; color:#3a0d06; }
 .edgrid { display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:22px; align-items:start; }
 .field { margin-bottom:14px; } .field label { display:block; font:600 10px 'Montserrat',sans-serif; letter-spacing:1.8px; text-transform:uppercase; color:var(--white-soft); margin-bottom:6px; } .field small { display:block; color:var(--white-soft); font-size:12px; margin-top:4px; }
 .title-in { font:400 30px/1.2 'Cormorant Garamond',serif !important; }
@@ -1816,6 +1816,9 @@ var firstTitle=document.title,firstDesc=($('meta[name=description]')||{}).conten
 
 function published(){var t=now();return S.posts.filter(function(p){return p.status==='published'&&(!p.publishedAt||p.publishedAt<=t)}).sort(function(a,b){return (b.publishedAt||0)-(a.publishedAt||0)})}
 function allPosts(){return S.posts.concat(S.drafts)}
+function livePosts(){return allPosts().filter(function(p){return p.status!=='trashed'})}
+function binPosts(){return allPosts().filter(function(p){return p.status==='trashed'})}
+var BIN_DAYS=30,DAY=86400000;
 function readTime(p){var w=(p.excerpt||'').split(/\s+/).length;(p.blocks||[]).forEach(function(b){w+=plain(b.html||b.text||'').split(/\s+/).filter(Boolean).length});return Math.max(1,Math.round(w/200))}
 function hasVideo(p){return !!(p.videoUrl||(p.blocks||[]).some(function(b){return b.t==='yt'||b.t==='ig'}))}
 
@@ -1926,7 +1929,7 @@ function renderPost(slug){
   var root=$('#postRoot');root.innerHTML='';
   var list=published(),i=-1;list.forEach(function(p,k){if(p.slug===slug)i=k});
   var p=i>=0?list[i]:null;
-  if(!p&&isAdmin){var d=allPosts().filter(function(x){return x.slug===slug})[0];if(d){root.appendChild(postBlock(d,true));setMeta(d.title+' (preview)','', '');setLd(null);return}}
+  if(!p&&isAdmin){var d=livePosts().filter(function(x){return x.slug===slug})[0];if(d){root.appendChild(postBlock(d,true));setMeta(d.title+' (preview)','', '');setLd(null);return}}
   if(!p){
     var msg=!db?'New writings are coming soon.':(!S.postsLoaded&&!S.error?'Loading…':'This blog was not found. It may have been unpublished or moved.');
     root.appendChild(el('div',{class:'post-wrap'},[el('a',{class:'backlink',href:'#blogs',text:'← All blogs'}),el('div',{class:'blog-status',text:msg})]));setMeta(firstTitle,firstDesc,'');setLd(null);return}
@@ -1984,17 +1987,17 @@ function renderAdmin(){
   if(!ready){root.innerHTML='<div class="gate"><h2>Loading…</h2></div>';return}
   if(!db||!isAdmin){renderGate();return}
   root.innerHTML='';
-  var tabs=el('div',{class:'cms-tabs'},[['dash','Dashboard'],['posts','Blogs'],['site','Website content'],['settings','Settings']].map(function(t){var b=el('button',{type:'button',class:'cms-btn sm',text:t[1],onclick:function(){A.tab=t[0];renderAdmin()}});if(A.tab===t[0])b.setAttribute('aria-current','true');return b}));
+  var tabs=el('div',{class:'cms-tabs'},[['dash','Dashboard'],['posts','Blogs'],['site','Website content'],['bin','Recycle bin'],['settings','Settings']].map(function(t){var b=el('button',{type:'button',class:'cms-btn sm',text:t[1]+(t[0]==='bin'&&binPosts().length?' ('+binPosts().length+')':''),onclick:function(){A.tab=t[0];renderAdmin()}});if(A.tab===t[0])b.setAttribute('aria-current','true');return b}));
   var bar=el('div',{class:'cms-bar'},[el('div',{},[el('a',{class:'backlink',href:'#home-top',text:'← Site'})].concat(window.CORD_AUTH?[el('button',{type:'button',class:'cms-btn sm',text:'Sign out',style:'margin-left:10px',onclick:function(){window.CORD_AUTH.signOut().then(function(){location.hash='#blogs';location.reload()})}})]:[])),tabs,el('button',{type:'button',class:'cms-btn primary',text:'+ New blog',onclick:function(){openEditor(null)}})]);
   if(A.tab==='edit'){renderEditor(root);return}
   root.appendChild(bar);
-  if(A.tab==='dash')dash(root);else if(A.tab==='site')siteTab(root);else if(A.tab==='settings')settingsTab(root);else listAdmin(root);
+  if(A.tab==='dash')dash(root);else if(A.tab==='site')siteTab(root);else if(A.tab==='settings')settingsTab(root);else if(A.tab==='bin')binTab(root);else listAdmin(root);
 }
 function cnt(s){return allPosts().filter(function(p){return p.status===s}).length}
 function dash(root){
-  var st=el('div',{class:'stats'});[['Total',allPosts().length],['Published',cnt('published')],['Drafts',cnt('draft')],['Scheduled',cnt('scheduled')],['Archived',cnt('archived')]].forEach(function(x){st.appendChild(el('div',{class:'stat'},[el('b',{text:String(x[1])}),el('span',{text:x[0]})]))});
+  var st=el('div',{class:'stats'});[['Total',livePosts().length],['Published',cnt('published')],['Drafts',cnt('draft')],['Scheduled',cnt('scheduled')],['Archived',cnt('archived')]].forEach(function(x){st.appendChild(el('div',{class:'stat'},[el('b',{text:String(x[1])}),el('span',{text:x[0]})]))});
   root.appendChild(st);
-  var rec=allPosts().sort(function(a,b){return (b.updatedAt||0)-(a.updatedAt||0)}).slice(0,5);
+  var rec=livePosts().sort(function(a,b){return (b.updatedAt||0)-(a.updatedAt||0)}).slice(0,5);
   var p=el('div',{class:'panel'},[el('h2',{text:'Recently updated'})]);
   if(!rec.length)p.appendChild(el('p',{class:'hint2',text:'Nothing yet. Click “+ New blog” to write your first one.'}));
   var rows=el('div',{class:'rows'});rec.forEach(function(x){rows.appendChild(adminRow(x))});p.appendChild(rows);root.appendChild(p);
@@ -2019,8 +2022,8 @@ function listAdmin(root){
   var s=el('select',{'aria-label':'Filter by status',onchange:function(e){A.st=e.target.value;fill()}},[['','All statuses'],['published','Published'],['draft','Drafts'],['scheduled','Scheduled'],['archived','Archived']].map(function(o){var op=el('option',{value:o[0],text:o[1]});if(A.st===o[0])op.selected=true;return op}));
   root.appendChild(el('div',{class:'lst-tools',style:'justify-content:flex-start'},[q,s]));
   var rows=el('div',{class:'rows'});root.appendChild(rows);
-  function fill(){rows.innerHTML='';var qq=A.q.toLowerCase();var l=allPosts().filter(function(p){return (!A.st||p.status===A.st)&&(!qq||((p.title||'')+' '+(p.category||'')+' '+(p.tags||[]).join(' ')).toLowerCase().indexOf(qq)>=0)}).sort(function(a,b){return (b.updatedAt||0)-(a.updatedAt||0)});
-    if(!l.length)rows.appendChild(el('p',{class:'hint2',text:allPosts().length?'No blogs match.':'No blogs yet. Click “+ New blog”.'}));l.forEach(function(p){rows.appendChild(adminRow(p))})}
+  function fill(){rows.innerHTML='';var qq=A.q.toLowerCase();var l=livePosts().filter(function(p){return (!A.st||p.status===A.st)&&(!qq||((p.title||'')+' '+(p.category||'')+' '+(p.tags||[]).join(' ')).toLowerCase().indexOf(qq)>=0)}).sort(function(a,b){return (b.updatedAt||0)-(a.updatedAt||0)});
+    if(!l.length)rows.appendChild(el('p',{class:'hint2',text:livePosts().length?'No blogs match.':'No blogs yet. Click “+ New blog”.'}));l.forEach(function(p){rows.appendChild(adminRow(p))})}
   fill();
 }
 
@@ -2040,8 +2043,39 @@ async function move(p,status){
   try{await persist(q,p);toast(status==='published'?'Published':status==='archived'?'Archived':'Moved to drafts')}catch(e){toast('Could not save: '+(e&&e.message||'error'),1)}
 }
 async function delPost(p){
-  if(!await confirmBox('Delete this blog?','“'+(p.title||'Untitled')+'” will be permanently removed. This cannot be undone.','Delete'))return;
-  try{await db.doc(colFor(p.status)+'/'+p.slug).delete();toast('Deleted')}catch(e){toast('Could not delete: '+(e&&e.message||'error'),1)}
+  if(!await confirmBox('Move to Recycle bin?','“'+(p.title||'Untitled')+'” will be taken off the website and moved to the Recycle bin. You can restore it from there for '+BIN_DAYS+' days.','Move to bin'))return;
+  var q=clean(p);q.prevStatus=p.status;q.status='trashed';q.deletedAt=now();q.updatedAt=now();
+  try{await persist(q,p);toast('Moved to Recycle bin. Open the Recycle bin tab to restore it.')}catch(e){toast('Could not delete: '+(e&&e.message||'error'),1)}
+}
+async function restorePost(p){
+  var q=clean(p),s=q.prevStatus||'draft';
+  if(s==='trashed'||s==='scheduled'&&(!q.scheduledAt||q.scheduledAt<=now()))s='draft';
+  q.status=s;delete q.deletedAt;delete q.prevStatus;q.updatedAt=now();
+  try{await persist(q,p);toast('Restored as '+s+'.')}catch(e){toast('Could not restore: '+(e&&e.message||'error'),1)}
+}
+async function purgePost(p){
+  if(!await confirmBox('Delete forever?','“'+(p.title||'Untitled')+'” will be permanently removed. This cannot be undone.','Delete forever'))return;
+  try{await db.doc('drafts/'+p.slug).delete();toast('Deleted forever')}catch(e){toast('Could not delete: '+(e&&e.message||'error'),1)}
+}
+async function emptyBin(){
+  var l=binPosts();if(!l.length)return;
+  if(!await confirmBox('Empty the Recycle bin?',l.length+' blog'+(l.length>1?'s':'')+' will be permanently removed. This cannot be undone.','Empty bin'))return;
+  for(var i=0;i<l.length;i++){try{await db.doc('drafts/'+l[i].slug).delete()}catch(e){}}
+  toast('Recycle bin emptied');
+}
+function binTab(root){
+  var l=binPosts().sort(function(a,b){return (b.deletedAt||0)-(a.deletedAt||0)});
+  var head=[el('h2',{text:'Recycle bin'}),el('p',{class:'hint2',text:'Deleted blogs stay here for '+BIN_DAYS+' days, then are removed for good. Restore puts a blog back exactly as it was.'})];
+  if(l.length)head.push(el('div',{style:'margin-top:12px'},[el('button',{type:'button',class:'cms-btn sm danger',text:'Empty bin',onclick:emptyBin})]));
+  root.appendChild(el('div',{class:'panel'},head));
+  var rows=el('div',{class:'rows'});root.appendChild(rows);
+  if(!l.length){rows.appendChild(el('p',{class:'hint2',text:'The Recycle bin is empty. Blogs you delete will appear here.'}));return}
+  l.forEach(function(p){
+    var left=Math.max(0,Math.ceil(((p.deletedAt||0)+BIN_DAYS*DAY-now())/DAY));
+    var acts=el('div',{class:'acts'},[el('button',{type:'button',class:'cms-btn sm primary',text:'Restore',onclick:function(){restorePost(p)}}),el('button',{type:'button',class:'cms-btn sm danger',text:'Delete forever',onclick:function(){purgePost(p)}})]);
+    var meta=el('small',{},[pill(p),'Deleted '+fmtDate(p.deletedAt)+' · '+left+' day'+(left===1?'':'s')+' left · was '+(p.prevStatus||'draft')]);
+    rows.appendChild(el('div',{class:'row-p'},[el('div',{},[el('h3',{text:p.title||'Untitled'}),meta]),acts]));
+  });
 }
 
 /* ---- editor ---- */
@@ -2188,12 +2222,14 @@ async function shrink(file){
 /* ---- scheduled sweep ---- */
 async function sweep(){
   if(!isAdmin||!S.draftsLoaded)return;var t=now();
+  var old=S.drafts.filter(function(p){return p.status==='trashed'&&p.deletedAt&&p.deletedAt<t-BIN_DAYS*DAY});
+  for(var k=0;k<old.length;k++){try{await db.doc('drafts/'+old[k].slug).delete()}catch(e){}}
   var due=S.drafts.filter(function(p){return p.status==='scheduled'&&p.scheduledAt&&p.scheduledAt<=t});
   for(var i=0;i<due.length;i++){var q=clean(due[i]);q.status='published';q.publishedAt=q.scheduledAt;delete q.scheduledAt;q.updatedAt=t;try{await persist(q,due[i])}catch(e){}}
 }
 
 /* ---------- data wiring ---------- */
-function rerender(){renderHome();var v=document.body.className;if(/rt-blogs/.test(v))renderList();else if(/rt-post/.test(v)){var h=location.hash.slice(6);var cur=$('#postRoot');if(!A.noReRender)renderPost(h)}else if(/rt-admin/.test(v)&&(A.tab==='dash'||A.tab==='posts')&&!$('.gate-form'))renderAdmin()}
+function rerender(){renderHome();var v=document.body.className;if(/rt-blogs/.test(v))renderList();else if(/rt-post/.test(v)){var h=location.hash.slice(6);var cur=$('#postRoot');if(!A.noReRender)renderPost(h)}else if(/rt-admin/.test(v)&&(A.tab==='dash'||A.tab==='posts'||A.tab==='bin')&&!$('.gate-form'))renderAdmin()}
 function snapToList(snap){return snap.docs.map(function(d){var x=d.data();return Object.assign({},x,{slug:d.id})})}
 async function init(){
   renderHome();
